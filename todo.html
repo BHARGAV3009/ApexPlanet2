@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=add" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="todo.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="headings">
+        <h2 class="heading-main">Hey, <span id="userName"></span></h2>
+        <p class="heading-sub">Welcome Back</p>
+    </div>
+    <div class="todo-container">
+        <div class="todo">
+            <div class="in-btn">
+                <div class="todo-input">
+                    <label for="task">Enter New Task</label>
+                    <input type="text" id="todo-task">
+                </div>
+                <button id="add-task"><span class="material-symbols-outlined">add</span></button>
+                <button id="add-task-mobile">Add Task</button>
+            </div>
+            <h2>Your Tasks</h2>
+            <div id="task-list">            
+            </div>
+        </div>
+    </div>
+
+    <div class="alert hide" id="alert-tag">
+        <span class="fa-solid fa-circle-exclamation"></span>
+        <span class="msg">Warning: Please Enter the Task!</span>
+        <span class="close-btn">
+            <span class="fa-solid fa-times"></span>
+        </span>
+    </div>
+
+    <script src="todo.js"></script>
+</body>
+</html>
